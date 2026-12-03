@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Devgress gate requests">
+<defs>
+<style>
+.f{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;fill:#111827;font-size:14px}
+.mu{fill:#64748B}
+.b{font-weight:700}
+.s{font-size:12px}
+.w{fill:#fff}
+.cd{fill:#fff;stroke:#E2E8F0}
+.nv{fill:#4B5563;font-size:14px}
+.lb{font-size:9px;font-weight:700;fill:#94A3B8;letter-spacing:.5px}
+.fb{fill:#F1F5F9}
+.ft{font-size:12px;font-weight:600;fill:#64748B}
+</style>
+</defs>
+<rect width="1200" height="750" fill="#F8F9FA"/>
+<!-- sidebar -->
+<rect width="240" height="750" fill="#fff"/>
+<line x1="240" y1="0" x2="240" y2="750" stroke="#EBF0F5"/>
+<circle cx="42" cy="44" r="20" fill="#7A0000"/>
+<path d="M42 33 L51 37 V44 C51 49 47 52 42 55 C37 52 33 49 33 44 V37 Z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="44" class="f b" font-size="17">Devgress</text>
+<text x="72" y="60" class="f mu s">v2.0.0</text>
+<circle cx="38" cy="116" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="121" class="f nv">Dashboard</text>
+<circle cx="38" cy="162" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="167" class="f nv">Students &amp; Devices</text>
+<circle cx="38" cy="208" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="213" class="f nv">Gate Screen</text>
+<rect x="14" y="234" width="212" height="40" rx="12" fill="#7A0000"/>
+<circle cx="38" cy="254" r="5" fill="none" stroke="#fff" stroke-width="1.6"/><text x="58" y="259" class="f w b">Gate Requests</text>
+<circle cx="38" cy="300" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="305" class="f nv">Activity Log</text>
+<circle cx="38" cy="346" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="351" class="f nv">User Management</text>
+<circle cx="38" cy="392" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="397" class="f nv">Reports</text>
+<circle cx="38" cy="438" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="443" class="f nv">Audit Log</text>
+<circle cx="38" cy="484" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="489" class="f nv">Settings</text>
+<line x1="0" y1="610" x2="240" y2="610" stroke="#EBF0F5"/>
+<circle cx="38" cy="650" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="655" class="f nv">Change Password</text>
+<circle cx="38" cy="696" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="701" class="f nv">Logout</text>
+<!-- top bar -->
+<rect x="240" y="0" width="960" height="64" fill="#fff"/>
+<line x1="240" y1="64" x2="1200" y2="64" stroke="#E9ECEF"/>
+<text x="276" y="38" class="f" style="fill:#495057" font-size="13">Friday, November 27, 2026</text>
+<text x="1060" y="30" class="f b" text-anchor="end" style="fill:#212529" font-size="13">Administrator</text>
+<rect x="1006" y="36" width="54" height="16" rx="4" fill="#7A0000"/><text x="1033" y="48" class="f w b" text-anchor="middle" font-size="10">ADMIN</text>
+<circle cx="1140" cy="32" r="20" fill="#7A0000"/><text x="1140" y="38" class="f w b" text-anchor="middle" font-size="16">A</text>
+<!-- header -->
+<rect x="276" y="80" width="46" height="46" rx="12" fill="#FDF6E3"/><rect x="291" y="92" width="16" height="22" rx="2" fill="none" stroke="#7A0000" stroke-width="2"/>
+<text x="336" y="100" class="f b" style="fill:#0F172A" font-size="20">Gate Requests</text>
+<text x="336" y="118" class="f mu s">Friday, November 27, 2026</text>
+<rect x="1074" y="92" width="90" height="24" rx="12" fill="#FEF3C7"/><text x="1119" y="108" text-anchor="middle" class="f b" style="fill:#92400E" font-size="11">3 Pending</text>
+<!-- search -->
+<rect x="276" y="148" width="554" height="38" rx="12" class="cd"/>
+<circle cx="296" cy="167" r="6" fill="none" stroke="#94A3B8" stroke-width="1.6"/><line x1="300" y1="171" x2="305" y2="176" stroke="#94A3B8" stroke-width="1.6"/>
+<text x="316" y="172" class="f s" style="fill:#94A3B8">Search by student ID, device serial, or device details...</text>
+<!-- filters -->
+<rect x="276" y="198" width="554" height="80" rx="14" class="cd"/>
+<text x="294" y="226" class="f lb">STATUS</text>
+<rect x="360" y="212" width="94" height="26" rx="8" fill="#7A0000"/><text x="407" y="229" text-anchor="middle" class="f s b w">Pending</text>
+<rect x="462" y="212" width="94" height="26" rx="8" class="fb"/><text x="509" y="229" text-anchor="middle" class="f ft">Approved</text>
+<rect x="564" y="212" width="94" height="26" rx="8" class="fb"/><text x="611" y="229" text-anchor="middle" class="f ft">Rejected</text>
+<rect x="666" y="212" width="48" height="26" rx="8" class="fb"/><text x="690" y="229" text-anchor="middle" class="f ft">All</text>
+<line x1="294" y1="244" x2="812" y2="244" stroke="#F1F5F9"/>
+<text x="294" y="266" class="f lb">DIRECTION</text>
+<rect x="360" y="252" width="42" height="24" rx="8" fill="#7A0000"/><text x="381" y="268" text-anchor="middle" class="f s b w">All</text>
+<rect x="410" y="252" width="54" height="24" rx="8" class="fb"/><text x="437" y="268" text-anchor="middle" class="f ft">↓ IN</text>
+<rect x="472" y="252" width="62" height="24" rx="8" class="fb"/><text x="503" y="268" text-anchor="middle" class="f ft">↑ OUT</text>
+<!-- card 1 : Paolo Garcia -->
+<rect x="276" y="292" width="554" height="130" rx="14" class="cd"/>
+<circle cx="306" cy="322" r="18" fill="#FDF6E3"/><text x="306" y="328" text-anchor="middle" class="f b" style="fill:#7A0000">P</text>
+<text x="334" y="318" class="f b" style="fill:#0F172A">Paolo Garcia</text><text x="334" y="334" class="f mu" font-size="11">2024-00104 · BSCS-4A</text>
+<rect x="680" y="308" width="56" height="22" rx="11" fill="#FEF3C7"/><text x="708" y="323" text-anchor="middle" class="f b" style="fill:#92400E" font-size="11">↑ OUT</text>
+<rect x="744" y="308" width="70" height="22" rx="11" fill="#FEF3C7"/><text x="779" y="323" text-anchor="middle" class="f b" style="fill:#92400E" font-size="11">PENDING</text>
+<line x1="294" y1="348" x2="812" y2="348" stroke="#F1F5F9"/>
+<text x="294" y="366" class="f lb">DEVICE</text><text x="470" y="366" class="f lb">SERIAL</text><text x="660" y="366" class="f lb">SCHEDULED</text>
+<text x="294" y="384" class="f" style="font-weight:600;fill:#1E293B" font-size="13">HP Pavilion 15</text><text x="470" y="384" class="f" style="font-weight:600;fill:#1E293B" font-size="13">HP-1188</text><text x="660" y="384" class="f" style="font-weight:600;fill:#1E293B" font-size="13">4:30 PM</text>
+<rect x="294" y="392" width="92" height="24" rx="6" fill="#7A0000"/><text x="340" y="408" text-anchor="middle" class="f s b w">✓ Approve</text>
+<rect x="394" y="392" width="80" height="24" rx="6" class="fb" stroke="#E2E8F0"/><text x="434" y="408" text-anchor="middle" class="f s b" style="fill:#475569">✕ Reject</text>
+<text x="812" y="408" text-anchor="end" class="f" style="fill:#94A3B8" font-size="11">Requested by Administrator</text>
+<!-- card 2 : Bea Navarro -->
+<rect x="276" y="430" width="554" height="130" rx="14" class="cd"/>
+<circle cx="306" cy="460" r="18" fill="#FDF6E3"/><text x="306" y="466" text-anchor="middle" class="f b" style="fill:#7A0000">B</text>
+<text x="334" y="456" class="f b" style="fill:#0F172A">Bea Navarro</text><text x="334" y="472" class="f mu" font-size="11">2024-00107 · BSIT-3B</text>
+<rect x="688" y="446" width="48" height="22" rx="11" fill="#DCFCE7"/><text x="712" y="461" text-anchor="middle" class="f b" style="fill:#166534" font-size="11">↓ IN</text>
+<rect x="744" y="446" width="70" height="22" rx="11" fill="#FEF3C7"/><text x="779" y="461" text-anchor="middle" class="f b" style="fill:#92400E" font-size="11">PENDING</text>
+<line x1="294" y1="486" x2="812" y2="486" stroke="#F1F5F9"/>
+<text x="294" y="504" class="f lb">DEVICE</text><text x="470" y="504" class="f lb">SERIAL</text><text x="660" y="504" class="f lb">SCHEDULED</text>
+<text x="294" y="522" class="f" style="font-weight:600;fill:#1E293B" font-size="13">Dell Inspiron 14</text><text x="470" y="522" class="f" style="font-weight:600;fill:#1E293B" font-size="13">DEL-3306</text><text x="660" y="522" class="f" style="font-weight:600;fill:#1E293B" font-size="13">1:45 PM</text>
+<rect x="294" y="530" width="92" height="24" rx="6" fill="#7A0000"/><text x="340" y="546" text-anchor="middle" class="f s b w">✓ Approve</text>
+<rect x="394" y="530" width="80" height="24" rx="6" class="fb" stroke="#E2E8F0"/><text x="434" y="546" text-anchor="middle" class="f s b" style="fill:#475569">✕ Reject</text>
+<text x="812" y="546" text-anchor="end" class="f" style="fill:#94A3B8" font-size="11">Requested by Administrator</text>
+<!-- card 3 : John Reyes -->
+<rect x="276" y="568" width="554" height="130" rx="14" class="cd"/>
+<circle cx="306" cy="598" r="18" fill="#FDF6E3"/><text x="306" y="604" text-anchor="middle" class="f b" style="fill:#7A0000">J</text>
+<text x="334" y="594" class="f b" style="fill:#0F172A">John Reyes</text><text x="334" y="610" class="f mu" font-size="11">2024-00102 · BSIT-3A</text>
+<rect x="688" y="584" width="48" height="22" rx="11" fill="#DCFCE7"/><text x="712" y="599" text-anchor="middle" class="f b" style="fill:#166534" font-size="11">↓ IN</text>
+<rect x="744" y="584" width="70" height="22" rx="11" fill="#FEF3C7"/><text x="779" y="599" text-anchor="middle" class="f b" style="fill:#92400E" font-size="11">PENDING</text>
+<line x1="294" y1="624" x2="812" y2="624" stroke="#F1F5F9"/>
+<text x="294" y="642" class="f lb">DEVICE</text><text x="470" y="642" class="f lb">SERIAL</text><text x="660" y="642" class="f lb">SCHEDULED</text>
+<text x="294" y="660" class="f" style="font-weight:600;fill:#1E293B" font-size="13">Lenovo ThinkPad E14</text><text x="470" y="660" class="f" style="font-weight:600;fill:#1E293B" font-size="13">LEN-4402</text><text x="660" y="660" class="f" style="font-weight:600;fill:#1E293B" font-size="13">1:30 PM</text>
+<rect x="294" y="668" width="92" height="24" rx="6" fill="#7A0000"/><text x="340" y="684" text-anchor="middle" class="f s b w">✓ Approve</text>
+<rect x="394" y="668" width="80" height="24" rx="6" class="fb" stroke="#E2E8F0"/><text x="434" y="684" text-anchor="middle" class="f s b" style="fill:#475569">✕ Reject</text>
+<text x="812" y="684" text-anchor="end" class="f" style="fill:#94A3B8" font-size="11">Requested by Administrator</text>
+<!-- right column -->
+<rect x="850" y="148" width="314" height="100" rx="14" fill="#7A0000"/>
+<text x="1007" y="174" text-anchor="middle" class="f w b" style="opacity:.65" font-size="10">CURRENT TIME</text>
+<text x="1007" y="214" text-anchor="middle" class="f w b" font-size="32">9:41 AM</text>
+<text x="1007" y="236" text-anchor="middle" class="f w" style="opacity:.7" font-size="11">Friday, November 27, 2026</text>
+<rect x="850" y="262" width="314" height="290" rx="14" class="cd"/>
+<text x="866" y="286" class="f" style="font-size:10px;font-weight:700;fill:#94A3B8">TODAY'S ACTIVITY</text>
+<rect x="864" y="298" width="286" height="50" rx="10" fill="#F0FDF4"/><text x="882" y="330" class="f b" style="fill:#15803D" font-size="18">↓</text><text x="908" y="318" class="f b" style="fill:#15803D" font-size="9">INGRESS (IN)</text><text x="908" y="338" class="f b" style="fill:#0F172A" font-size="13">0 approved</text>
+<rect x="864" y="356" width="286" height="50" rx="10" fill="#FEF3C7"/><text x="882" y="388" class="f b" style="fill:#92400E" font-size="18">↑</text><text x="908" y="376" class="f b" style="fill:#92400E" font-size="9">EGRESS (OUT)</text><text x="908" y="396" class="f b" style="fill:#0F172A" font-size="13">0 approved</text>
+<rect x="864" y="414" width="286" height="50" rx="10" fill="#FFF7ED"/><circle cx="888" cy="439" r="8" fill="none" stroke="#C2410C" stroke-width="2"/><text x="908" y="434" class="f b" style="fill:#C2410C" font-size="9">PENDING</text><text x="908" y="454" class="f b" style="fill:#0F172A" font-size="13">3 waiting</text>
+<rect x="864" y="472" width="286" height="50" rx="10" fill="#FEF2F2"/><text x="882" y="504" class="f b" style="fill:#991B1B" font-size="18">✕</text><text x="908" y="492" class="f b" style="fill:#991B1B" font-size="9">REJECTED</text><text x="908" y="512" class="f b" style="fill:#0F172A" font-size="13">1 today</text>
+<rect x="850" y="566" width="314" height="132" rx="14" class="cd"/>
+<text x="866" y="590" class="f" style="font-size:10px;font-weight:700;fill:#94A3B8">QUICK GUIDE</text>
+<text x="866" y="614" class="f mu s">• Tap a card to see details</text>
+<text x="866" y="634" class="f mu s">• PENDING → approve or reject</text>
+<text x="866" y="654" class="f mu s">• ↓ IN = bringing a device inside</text>
+<text x="866" y="674" class="f mu s">• ↑ OUT = taking a device outside</text>
+</svg>

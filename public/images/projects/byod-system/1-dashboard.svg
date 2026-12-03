@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Devgress dashboard">
+<defs>
+<style>
+.f{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;fill:#111827;font-size:14px}
+.mu{fill:#64748B}
+.b{font-weight:700}
+.s{font-size:12px}
+.w{fill:#fff}
+.cd{fill:#fff;stroke:#E5E7EB}
+.nv{fill:#4B5563;font-size:14px}
+</style>
+</defs>
+<rect width="1200" height="750" fill="#F8F9FA"/>
+<!-- sidebar -->
+<rect width="240" height="750" fill="#fff"/>
+<line x1="240" y1="0" x2="240" y2="750" stroke="#EBF0F5"/>
+<circle cx="42" cy="44" r="20" fill="#7A0000"/>
+<path d="M42 33 L51 37 V44 C51 49 47 52 42 55 C37 52 33 49 33 44 V37 Z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="44" class="f b" font-size="17">Devgress</text>
+<text x="72" y="60" class="f mu s">v2.0.0</text>
+<rect x="14" y="96" width="212" height="40" rx="12" fill="#7A0000"/>
+<circle cx="38" cy="116" r="5" fill="none" stroke="#fff" stroke-width="1.6"/><text x="58" y="121" class="f w b">Dashboard</text>
+<circle cx="38" cy="162" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="167" class="f nv">Students &amp; Devices</text>
+<circle cx="38" cy="208" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="213" class="f nv">Gate Screen</text>
+<circle cx="38" cy="254" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="259" class="f nv">Gate Requests</text>
+<circle cx="38" cy="300" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="305" class="f nv">Activity Log</text>
+<circle cx="38" cy="346" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="351" class="f nv">User Management</text>
+<circle cx="38" cy="392" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="397" class="f nv">Reports</text>
+<circle cx="38" cy="438" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="443" class="f nv">Audit Log</text>
+<circle cx="38" cy="484" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="489" class="f nv">Settings</text>
+<line x1="0" y1="610" x2="240" y2="610" stroke="#EBF0F5"/>
+<circle cx="38" cy="650" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="655" class="f nv">Change Password</text>
+<circle cx="38" cy="696" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="701" class="f nv">Logout</text>
+<!-- top bar -->
+<rect x="240" y="0" width="960" height="64" fill="#fff"/>
+<line x1="240" y1="64" x2="1200" y2="64" stroke="#E9ECEF"/>
+<text x="276" y="38" class="f" style="fill:#495057" font-size="13">Friday, November 27, 2026</text>
+<text x="1060" y="30" class="f b" text-anchor="end" style="fill:#212529" font-size="13">Administrator</text>
+<rect x="1006" y="36" width="54" height="16" rx="4" fill="#7A0000"/><text x="1033" y="48" class="f w b" text-anchor="middle" font-size="10">ADMIN</text>
+<circle cx="1140" cy="32" r="20" fill="#7A0000"/><text x="1140" y="38" class="f w b" text-anchor="middle" font-size="16">A</text>
+<!-- title -->
+<text x="276" y="118" class="f b" font-size="24">Dashboard</text>
+<text x="276" y="142" class="f mu" font-size="14">Welcome back, Administrator. Here's what's happening on campus today.</text>
+<!-- stat cards -->
+<rect x="276" y="164" width="166" height="100" rx="12" class="cd"/><rect x="290" y="178" width="28" height="28" rx="8" fill="#7A0000"/><circle cx="304" cy="192" r="6" fill="none" stroke="#fff" stroke-width="1.6"/><text x="428" y="196" text-anchor="end" class="f b" style="fill:#10B981" font-size="12">+12%</text><text x="290" y="238" class="f b" font-size="24">8</text><text x="290" y="256" class="f mu" font-size="13">Total Students</text>
+<rect x="456" y="164" width="166" height="100" rx="12" class="cd"/><rect x="470" y="178" width="28" height="28" rx="8" fill="#D97706"/><circle cx="484" cy="192" r="6" fill="none" stroke="#fff" stroke-width="1.6"/><text x="608" y="196" text-anchor="end" class="f b" style="fill:#10B981" font-size="12">+8%</text><text x="470" y="238" class="f b" font-size="24">11</text><text x="470" y="256" class="f mu" font-size="13">Total Devices</text>
+<rect x="636" y="164" width="166" height="100" rx="12" class="cd"/><rect x="650" y="178" width="28" height="28" rx="8" fill="#059669"/><circle cx="664" cy="192" r="6" fill="none" stroke="#fff" stroke-width="1.6"/><text x="788" y="196" text-anchor="end" class="f b" style="fill:#6C757D" font-size="12">64%</text><text x="650" y="238" class="f b" font-size="24">7</text><text x="650" y="256" class="f mu" font-size="13">Devices Inside</text>
+<rect x="816" y="164" width="166" height="100" rx="12" class="cd"/><rect x="830" y="178" width="28" height="28" rx="8" fill="#2563EB"/><circle cx="844" cy="192" r="6" fill="none" stroke="#fff" stroke-width="1.6"/><text x="968" y="196" text-anchor="end" class="f b" style="fill:#10B981" font-size="12">+35%</text><text x="830" y="238" class="f b" font-size="24">7</text><text x="830" y="256" class="f mu" font-size="13">Today's Entries</text>
+<rect x="996" y="164" width="166" height="100" rx="12" class="cd"/><rect x="1010" y="178" width="28" height="28" rx="8" fill="#EA580C"/><circle cx="1024" cy="192" r="6" fill="none" stroke="#fff" stroke-width="1.6"/><text x="1148" y="196" text-anchor="end" class="f b" style="fill:#10B981" font-size="12">+12%</text><text x="1010" y="238" class="f b" font-size="24">3</text><text x="1010" y="256" class="f mu" font-size="13">Today's Exits</text>
+<!-- entry chart -->
+<rect x="276" y="288" width="540" height="420" rx="12" class="cd"/>
+<text x="300" y="324" class="f b" font-size="16">Today's Entry Pattern</text>
+<g stroke="#F1F3F5"><line x1="306" y1="352" x2="790" y2="352"/><line x1="306" y1="417" x2="790" y2="417"/><line x1="306" y1="482" x2="790" y2="482"/><line x1="306" y1="547" x2="790" y2="547"/></g>
+<g stroke="#E5E7EB"><line x1="306" y1="352" x2="306" y2="612"/><line x1="306" y1="612" x2="790" y2="612"/></g>
+<g fill="#7A0000">
+<rect x="312" y="453" width="28" height="159" rx="3"/>
+<rect x="352" y="373" width="28" height="239" rx="3"/>
+<rect x="393" y="453" width="28" height="159" rx="3"/>
+<rect x="433" y="610" width="28" height="2"/><rect x="473" y="610" width="28" height="2"/><rect x="514" y="610" width="28" height="2"/><rect x="554" y="610" width="28" height="2"/><rect x="594" y="610" width="28" height="2"/><rect x="635" y="610" width="28" height="2"/><rect x="675" y="610" width="28" height="2"/><rect x="715" y="610" width="28" height="2"/><rect x="756" y="610" width="28" height="2"/>
+</g>
+<g class="f s" text-anchor="middle" style="fill:#495057" font-size="10"><text x="326" y="447">2</text><text x="366" y="367">3</text><text x="407" y="447">2</text></g>
+<g class="f" text-anchor="middle" style="fill:#868E96" font-size="10">
+<text x="326" y="630">7 AM</text><text x="366" y="630">8 AM</text><text x="407" y="630">9 AM</text><text x="447" y="630">10 AM</text><text x="487" y="630">11 AM</text><text x="528" y="630">12 PM</text><text x="568" y="630">1 PM</text><text x="608" y="630">2 PM</text><text x="649" y="630">3 PM</text><text x="689" y="630">4 PM</text><text x="729" y="630">5 PM</text><text x="770" y="630">6 PM</text>
+</g>
+<!-- device breakdown -->
+<rect x="830" y="288" width="334" height="420" rx="12" class="cd"/>
+<text x="854" y="324" class="f b" font-size="16">Device Breakdown</text>
+<g>
+<text x="854" y="360" class="f" style="fill:#495057" font-size="13">Laptops</text><text x="1140" y="360" text-anchor="end" class="f b" font-size="13">6</text>
+<rect x="854" y="368" width="286" height="8" rx="4" fill="#F1F3F5"/><rect x="854" y="368" width="156" height="8" rx="4" fill="#7A0000"/><text x="854" y="394" class="f" style="fill:#868E96" font-size="11">55% of all devices</text>
+<text x="854" y="444" class="f" style="fill:#495057" font-size="13">Tablets</text><text x="1140" y="444" text-anchor="end" class="f b" font-size="13">2</text>
+<rect x="854" y="452" width="286" height="8" rx="4" fill="#F1F3F5"/><rect x="854" y="452" width="52" height="8" rx="4" fill="#D97706"/><text x="854" y="478" class="f" style="fill:#868E96" font-size="11">18% of all devices</text>
+<text x="854" y="528" class="f" style="fill:#495057" font-size="13">Phones</text><text x="1140" y="528" text-anchor="end" class="f b" font-size="13">2</text>
+<rect x="854" y="536" width="286" height="8" rx="4" fill="#F1F3F5"/><rect x="854" y="536" width="52" height="8" rx="4" fill="#2563EB"/><text x="854" y="562" class="f" style="fill:#868E96" font-size="11">18% of all devices</text>
+<text x="854" y="612" class="f" style="fill:#495057" font-size="13">Others</text><text x="1140" y="612" text-anchor="end" class="f b" font-size="13">1</text>
+<rect x="854" y="620" width="286" height="8" rx="4" fill="#F1F3F5"/><rect x="854" y="620" width="26" height="8" rx="4" fill="#CED4DA"/><text x="854" y="646" class="f" style="fill:#868E96" font-size="11">9% of all devices</text>
+</g>
+</svg>

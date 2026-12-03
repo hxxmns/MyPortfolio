@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Devgress activity log">
+<defs>
+<style>
+.f{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;fill:#111827;font-size:14px}
+.mu{fill:#64748B}
+.b{font-weight:700}
+.s{font-size:12px}
+.w{fill:#fff}
+.cd{fill:#fff;stroke:#E2E8F0}
+.nv{fill:#4B5563;font-size:14px}
+.c{text-anchor:middle;font-size:12.5px}
+.ln{stroke:#F1F5F9}
+</style>
+</defs>
+<rect width="1200" height="750" fill="#F8F9FA"/>
+<!-- sidebar -->
+<rect width="240" height="750" fill="#fff"/>
+<line x1="240" y1="0" x2="240" y2="750" stroke="#EBF0F5"/>
+<circle cx="42" cy="44" r="20" fill="#7A0000"/>
+<path d="M42 33 L51 37 V44 C51 49 47 52 42 55 C37 52 33 49 33 44 V37 Z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="44" class="f b" font-size="17">Devgress</text>
+<text x="72" y="60" class="f mu s">v2.0.0</text>
+<circle cx="38" cy="116" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="121" class="f nv">Dashboard</text>
+<circle cx="38" cy="162" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="167" class="f nv">Students &amp; Devices</text>
+<circle cx="38" cy="208" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="213" class="f nv">Gate Screen</text>
+<circle cx="38" cy="254" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="259" class="f nv">Gate Requests</text>
+<rect x="14" y="280" width="212" height="40" rx="12" fill="#7A0000"/>
+<circle cx="38" cy="300" r="5" fill="none" stroke="#fff" stroke-width="1.6"/><text x="58" y="305" class="f w b">Activity Log</text>
+<circle cx="38" cy="346" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="351" class="f nv">User Management</text>
+<circle cx="38" cy="392" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="397" class="f nv">Reports</text>
+<circle cx="38" cy="438" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="443" class="f nv">Audit Log</text>
+<circle cx="38" cy="484" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="489" class="f nv">Settings</text>
+<line x1="0" y1="610" x2="240" y2="610" stroke="#EBF0F5"/>
+<circle cx="38" cy="650" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="655" class="f nv">Change Password</text>
+<circle cx="38" cy="696" r="5" fill="none" stroke="#4B5563" stroke-width="1.6"/><text x="58" y="701" class="f nv">Logout</text>
+<!-- top bar -->
+<rect x="240" y="0" width="960" height="64" fill="#fff"/>
+<line x1="240" y1="64" x2="1200" y2="64" stroke="#E9ECEF"/>
+<text x="276" y="38" class="f" style="fill:#495057" font-size="13">Friday, November 27, 2026</text>
+<text x="1060" y="30" class="f b" text-anchor="end" style="fill:#212529" font-size="13">Administrator</text>
+<rect x="1006" y="36" width="54" height="16" rx="4" fill="#7A0000"/><text x="1033" y="48" class="f w b" text-anchor="middle" font-size="10">ADMIN</text>
+<circle cx="1140" cy="32" r="20" fill="#7A0000"/><text x="1140" y="38" class="f w b" text-anchor="middle" font-size="16">A</text>
+<!-- title -->
+<text x="276" y="118" class="f b" font-size="24">Activity Log</text>
+<text x="276" y="142" class="f mu" font-size="14">Complete record of all device movements</text>
+<!-- stats -->
+<rect x="276" y="160" width="286" height="76" rx="12" class="cd"/><text x="296" y="198" class="f b" style="fill:#2563EB" font-size="24">7</text><text x="296" y="222" class="f mu" font-size="13">Total Entries</text>
+<rect x="577" y="160" width="286" height="76" rx="12" class="cd"/><text x="597" y="198" class="f b" style="fill:#EA580C" font-size="24">3</text><text x="597" y="222" class="f mu" font-size="13">Total Exits</text>
+<rect x="878" y="160" width="286" height="76" rx="12" class="cd"/><text x="898" y="198" class="f b" style="fill:#059669" font-size="24">8</text><text x="898" y="222" class="f mu" font-size="13">Unique Students</text>
+<!-- table card -->
+<rect x="276" y="252" width="888" height="466" rx="12" class="cd"/>
+<rect x="296" y="270" width="480" height="36" rx="8" fill="#fff" stroke="#D1D5DB"/>
+<text x="312" y="293" class="f s" style="fill:#9CA3AF">Search by student name, ID, or serial number...</text>
+<rect x="296" y="322" width="848" height="34" fill="#F8F9FA"/>
+<line x1="296" y1="356" x2="1144" y2="356" stroke="#E2E8F0"/>
+<g class="f s b mu c"><text x="346" y="344" class="f s b mu c">Timestamp</text><text x="462" y="344" class="f s b mu c">Student</text><text x="592" y="344" class="f s b mu c">Device</text><text x="702" y="344" class="f s b mu c">Serial</text><text x="796" y="344" class="f s b mu c">Direction</text><text x="912" y="344" class="f s b mu c">Operator</text><text x="1054" y="344" class="f s b mu c">Status</text></g>
+<g class="f c">
+<!-- r1 -->
+<text x="346" y="378" class="f c">12:03 PM</text><text x="462" y="378" class="f c b">Bea Navarro</text><text x="592" y="378" class="f c">Inspiron 14</text><text x="702" y="378" class="f c">DEL-3306</text>
+<rect x="769" y="364" width="54" height="20" rx="10" fill="#FEF3C7"/><text x="796" y="378" class="f b" style="fill:#92400E;text-anchor:middle;font-size:11px">↑ OUT</text>
+<text x="912" y="378" class="f c">Security Officer</text><rect x="1015" y="364" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="378" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="390" x2="1144" y2="390" class="ln"/>
+<!-- r2 -->
+<text x="346" y="412" class="f c">11:12 AM</text><text x="462" y="412" class="f c b">Katrina Dela Cruz</text><text x="592" y="412" class="f c">Aspire 5</text><text x="702" y="412" class="f c">ACE-5520</text>
+<rect x="769" y="398" width="54" height="20" rx="10" fill="#FEF3C7"/><text x="796" y="412" class="f b" style="fill:#92400E;text-anchor:middle;font-size:11px">↑ OUT</text>
+<text x="912" y="412" class="f c">Security Officer</text><rect x="1015" y="398" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="412" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="424" x2="1144" y2="424" class="ln"/>
+<!-- r3 -->
+<text x="346" y="446" class="f c">10:20 AM</text><text x="462" y="446" class="f c b">John Reyes</text><text x="592" y="446" class="f c">ThinkPad E14</text><text x="702" y="446" class="f c">LEN-4402</text>
+<rect x="769" y="432" width="54" height="20" rx="10" fill="#FEF3C7"/><text x="796" y="446" class="f b" style="fill:#92400E;text-anchor:middle;font-size:11px">↑ OUT</text>
+<text x="912" y="446" class="f c">Security Officer</text><rect x="1015" y="432" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="446" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="458" x2="1144" y2="458" class="ln"/>
+<!-- r4 -->
+<text x="346" y="480" class="f c">9:08 AM</text><text x="462" y="480" class="f c b">Carlo Mendoza</text><text x="592" y="480" class="f c">Modern 14</text><text x="702" y="480" class="f c">MSI-6609</text>
+<rect x="769" y="466" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="480" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="480" class="f c">Security Officer</text><rect x="1015" y="466" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="480" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="492" x2="1144" y2="492" class="ln"/>
+<!-- r5 -->
+<text x="346" y="514" class="f c">9:05 AM</text><text x="462" y="514" class="f c b">Carlo Mendoza</text><text x="592" y="514" class="f c">iPhone 14</text><text x="702" y="514" class="f c">APL-8842</text>
+<rect x="769" y="500" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="514" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="514" class="f c">Security Officer</text><rect x="1015" y="500" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="514" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="526" x2="1144" y2="526" class="ln"/>
+<!-- r6 -->
+<text x="346" y="548" class="f c">8:31 AM</text><text x="462" y="548" class="f c b">Miguel Torres</text><text x="592" y="548" class="f c">Redmi Pad</text><text x="702" y="548" class="f c">XIA-7714</text>
+<rect x="769" y="534" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="548" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="548" class="f c">Security Officer</text><rect x="1015" y="534" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="548" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="560" x2="1144" y2="560" class="ln"/>
+<!-- r7 -->
+<text x="346" y="582" class="f c">8:15 AM</text><text x="462" y="582" class="f c b">Paolo Garcia</text><text x="592" y="582" class="f c">Pavilion 15</text><text x="702" y="582" class="f c">HP-1188</text>
+<rect x="769" y="568" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="582" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="582" class="f c">Security Officer</text><rect x="1015" y="568" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="582" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="594" x2="1144" y2="594" class="ln"/>
+<!-- r8 -->
+<text x="346" y="616" class="f c">8:02 AM</text><text x="462" y="616" class="f c b">Angela Cruz</text><text x="592" y="616" class="f c">Galaxy S23</text><text x="702" y="616" class="f c">SAM-9031</text>
+<rect x="769" y="602" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="616" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="616" class="f c">Security Officer</text><rect x="1015" y="602" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="616" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="628" x2="1144" y2="628" class="ln"/>
+<!-- r9 -->
+<text x="346" y="650" class="f c">7:44 AM</text><text x="462" y="650" class="f c b">Maria Santos</text><text x="592" y="650" class="f c">iPad Air</text><text x="702" y="650" class="f c">APL-2210</text>
+<rect x="769" y="636" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="650" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="650" class="f c">Security Officer</text><rect x="1015" y="636" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="650" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+<line x1="296" y1="662" x2="1144" y2="662" class="ln"/>
+<!-- r10 -->
+<text x="346" y="684" class="f c">7:41 AM</text><text x="462" y="684" class="f c b">Maria Santos</text><text x="592" y="684" class="f c">ROG Zephyrus G14</text><text x="702" y="684" class="f c">ASU-7731</text>
+<rect x="769" y="670" width="54" height="20" rx="10" fill="#DCFCE7"/><text x="796" y="684" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">↓ IN</text>
+<text x="912" y="684" class="f c">Security Officer</text><rect x="1015" y="670" width="78" height="20" rx="10" fill="#DCFCE7"/><text x="1054" y="684" class="f b" style="fill:#166534;text-anchor:middle;font-size:11px">APPROVED</text>
+</g>
+</svg>

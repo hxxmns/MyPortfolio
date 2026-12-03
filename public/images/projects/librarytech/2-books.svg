@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Library Tech books screen" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a18"/><stop offset="1" stop-color="#0b1030"/></linearGradient>
+<radialGradient id="glow1" cx="85%" cy="0%" r="55%"><stop offset="0" stop-color="#a07cff" stop-opacity=".30"/><stop offset="1" stop-color="#a07cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0%" cy="100%" r="50%"><stop offset="0" stop-color="#7df3ff" stop-opacity=".18"/><stop offset="1" stop-color="#7df3ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7df3ff"/><stop offset="1" stop-color="#ff6fb1"/></linearGradient>
+<linearGradient id="navon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7df3ff" stop-opacity=".16"/><stop offset="1" stop-color="#7df3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7df3ff"/><stop offset="1" stop-color="#a07cff"/></linearGradient>
+<style>
+.t{font-family:Manrope,'Segoe UI',Arial,sans-serif;fill:#eaf0ff;font-size:14px}
+.m{fill:#8e9bc4}
+.s{font-size:12px}
+.b{font-weight:700}
+.h{font-family:Unbounded,'Segoe UI',Arial,sans-serif;font-weight:500;fill:#eaf0ff}
+.g{fill:#161c3c;fill-opacity:.62;stroke:#8caaff;stroke-opacity:.18}
+.in{fill:#070a18;fill-opacity:.7;stroke:#8caaff;stroke-opacity:.18}
+.ln{stroke:#8caaff;stroke-opacity:.08}
+</style>
+</defs>
+<rect width="1200" height="750" fill="url(#bg1)"/>
+<rect width="1200" height="750" fill="url(#glow1)"/>
+<rect width="1200" height="750" fill="url(#glow2)"/>
+<!-- sidebar -->
+<line x1="216" y1="0" x2="216" y2="750" stroke="#8caaff" stroke-opacity=".18"/>
+<text x="36" y="56" class="h" font-size="17" style="fill:url(#brand);font-weight:700">LIBRARY TECH</text>
+<text x="36" y="122" class="t m">Dashboard</text>
+<rect x="16" y="142" width="184" height="42" rx="12" fill="url(#navon)"/>
+<rect x="16" y="151" width="3" height="24" rx="2" fill="#7df3ff"/>
+<text x="36" y="168" class="t">Books</text>
+<text x="36" y="214" class="t m">Circulation</text>
+<text x="36" y="260" class="t m">Students</text>
+<text x="36" y="306" class="t m">Database schema</text>
+<text x="32" y="676" class="t m s">Library Admin (admin)</text>
+<rect x="28" y="692" width="84" height="30" rx="9" fill="none" stroke="#8caaff" stroke-opacity=".3"/>
+<text x="70" y="712" class="t s" text-anchor="middle">Log out</text>
+<!-- header -->
+<text x="240" y="72" class="h" font-size="28">Books</text>
+<text x="240" y="96" class="t m">books table: add and remove titles</text>
+<rect x="880" y="56" width="280" height="42" rx="11" class="in"/>
+<text x="898" y="82" class="t m">Search title or ISBN</text>
+<!-- add panel -->
+<rect x="240" y="116" width="920" height="116" rx="18" class="g"/>
+<text x="262" y="146" class="h" font-size="15">Add a book</text>
+<g>
+<text x="262" y="170" class="t m s">Title</text><rect x="262" y="178" width="170" height="38" rx="11" class="in"/>
+<text x="450" y="170" class="t m s">Author</text><rect x="450" y="178" width="150" height="38" rx="11" class="in"/><text x="464" y="202" class="t s">Jane Austen</text>
+<text x="618" y="170" class="t m s">Genre</text><rect x="618" y="178" width="150" height="38" rx="11" class="in"/><text x="632" y="202" class="t s">Classic</text>
+<text x="786" y="170" class="t m s">Copies</text><rect x="786" y="178" width="100" height="38" rx="11" class="in"/><text x="800" y="202" class="t s">3</text>
+<text x="904" y="170" class="t m s">Price</text><rect x="904" y="178" width="100" height="38" rx="11" class="in"/><text x="918" y="202" class="t s">10</text>
+<rect x="1022" y="178" width="116" height="38" rx="12" fill="url(#btn)"/><text x="1080" y="202" text-anchor="middle" class="t b" style="fill:#06091a">Add book</text>
+</g>
+<!-- table -->
+<rect x="240" y="252" width="920" height="438" rx="18" class="g"/>
+<g class="t m s">
+<text x="262" y="288" class="t m s">ID</text><text x="304" y="288" class="t m s">ISBN</text><text x="440" y="288" class="t m s">Title</text><text x="625" y="288" class="t m s">Author</text><text x="770" y="288" class="t m s">Genre</text><text x="935" y="288" class="t m s">Qty</text><text x="985" y="288" class="t m s">Price</text>
+</g>
+<line x1="262" y1="300" x2="1138" y2="300" stroke="#8caaff" stroke-opacity=".18"/>
+<g class="t s">
+<text x="262" y="332" class="t s">1</text><text x="304" y="332" class="t s">9780000000017</text><text x="440" y="332" class="t s">Pride and Prejudice</text><text x="625" y="332" class="t s">Jane Austen</text><text x="770" y="332" class="t s">Classic</text><text x="935" y="332" class="t s">6</text><text x="985" y="332" class="t s">$12.99</text>
+<line x1="262" y1="346" x2="1138" y2="346" class="ln"/>
+<text x="262" y="372" class="t s">2</text><text x="304" y="372" class="t s">9780000000024</text><text x="440" y="372" class="t s">Nineteen Eighty-Four</text><text x="625" y="372" class="t s">George Orwell</text><text x="770" y="372" class="t s">Dystopian</text><text x="935" y="372" class="t s">4</text><text x="985" y="372" class="t s">$11.50</text>
+<line x1="262" y1="386" x2="1138" y2="386" class="ln"/>
+<text x="262" y="412" class="t s">3</text><text x="304" y="412" class="t s">9780000000031</text><text x="440" y="412" class="t s">The Hobbit</text><text x="625" y="412" class="t s">J.R.R. Tolkien</text><text x="770" y="412" class="t s">Fantasy</text><text x="935" y="412" class="t s">8</text><text x="985" y="412" class="t s">$14.99</text>
+<line x1="262" y1="426" x2="1138" y2="426" class="ln"/>
+<text x="262" y="452" class="t s">4</text><text x="304" y="452" class="t s">9780000000038</text><text x="440" y="452" class="t s">Clean Code</text><text x="625" y="452" class="t s">Robert C. Martin</text><text x="770" y="452" class="t s">Technology</text><text x="935" y="452" class="t s">4</text><text x="985" y="452" class="t s">$39.95</text>
+<line x1="262" y1="466" x2="1138" y2="466" class="ln"/>
+<text x="262" y="492" class="t s">5</text><text x="304" y="492" class="t s">9780000000045</text><text x="440" y="492" class="t s">Sapiens</text><text x="625" y="492" class="t s">Yuval Noah Harari</text><text x="770" y="492" class="t s">History</text><text x="935" y="492" class="t s">7</text><text x="985" y="492" class="t s">$18.00</text>
+<line x1="262" y1="506" x2="1138" y2="506" class="ln"/>
+<text x="262" y="532" class="t s">6</text><text x="304" y="532" class="t s">9780000000052</text><text x="440" y="532" class="t s">The Alchemist</text><text x="625" y="532" class="t s">Paulo Coelho</text><text x="770" y="532" class="t s">Fiction</text><text x="935" y="532" class="t s">9</text><text x="985" y="532" class="t s">$13.25</text>
+<line x1="262" y1="546" x2="1138" y2="546" class="ln"/>
+<text x="262" y="572" class="t s">7</text><text x="304" y="572" class="t s">9780000000059</text><text x="440" y="572" class="t s">Noli Me Tangere</text><text x="625" y="572" class="t s">Jose Rizal</text><text x="770" y="572" class="t s">Philippine Literature</text><text x="935" y="572" class="t s">10</text><text x="985" y="572" class="t s">$9.99</text>
+<line x1="262" y1="586" x2="1138" y2="586" class="ln"/>
+<text x="262" y="612" class="t s">8</text><text x="304" y="612" class="t s">9780000000066</text><text x="440" y="612" class="t s">Animal Farm</text><text x="625" y="612" class="t s">George Orwell</text><text x="770" y="612" class="t s">Dystopian</text><text x="935" y="612" class="t s">3</text><text x="985" y="612" class="t s">$8.75</text>
+</g>
+<g>
+<rect x="1062" y="316" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="333" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="356" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="373" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="396" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="413" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="436" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="453" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="476" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="493" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="516" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="533" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="556" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="573" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+<rect x="1062" y="596" width="76" height="24" rx="9" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="1100" y="613" text-anchor="middle" class="t s" style="fill:#ff6b7d">Delete</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMjgzM2RjMS04ZGUzLTQzODctYmVkOC1jYTJlNjEzZTE3NWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHWip3PkUlcvdKLFS/ZV7aEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMzMwZDBiZi0wMmExLTRlNWUtOWYwOS1iODNjNzA2OGQ0OTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/z3Yf3M9DQi4VgVWlx04ZQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggABjbC3/zz7Da8GaUjiuxuYRms/UNZYJnf5fJnLd6CJekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIIs8TrAxgq8hKepBj6I8i0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICpWSGuG6h/ijhZs18Nxiy11znJk0HHupYPspWJtLFZOZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSQXZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQyODMzZGMxLThkZTMtNDM4Ny1iZWQ4LWNhMmU2MTNlMTc1Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg3NmE3N2ZmLTJmM2EtNDY0My1hMGE3LWI1ZTBlMjBhODk5YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAAGNsLf/PPsNrwZpSOK7G5hGaz9Q1lgmd/l8mct3oIl6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggwY4el1vFl6zaj6qIqF/hRoRnVJvTlMOJaj7jJnR4pq2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggtW6Ys6LSsChMDiZilu6VAdIjdcTqW47xLPNmrp4m1BV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMMV5/dn+7aMQNpoH+PNYY0pqIyZDywqHdKh3qcLEq7ZvCaNiKt/+HlGRPUB6hRM8HEBC1v9CSxCLB/TuJ3pgEo=</c2pa:manifest></metadata></svg>

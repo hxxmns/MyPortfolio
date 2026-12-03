@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Library Tech dashboard" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a18"/><stop offset="1" stop-color="#0b1030"/></linearGradient>
+<radialGradient id="glow1" cx="85%" cy="0%" r="55%"><stop offset="0" stop-color="#a07cff" stop-opacity=".30"/><stop offset="1" stop-color="#a07cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0%" cy="100%" r="50%"><stop offset="0" stop-color="#7df3ff" stop-opacity=".18"/><stop offset="1" stop-color="#7df3ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7df3ff"/><stop offset="1" stop-color="#ff6fb1"/></linearGradient>
+<linearGradient id="navon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7df3ff" stop-opacity=".16"/><stop offset="1" stop-color="#7df3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="c100" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(100 70% 46%)"/><stop offset="1" stop-color="hsl(150 60% 18%)"/></linearGradient>
+<linearGradient id="c350" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(350 70% 46%)"/><stop offset="1" stop-color="hsl(40 60% 18%)"/></linearGradient>
+<linearGradient id="c40" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(40 70% 46%)"/><stop offset="1" stop-color="hsl(90 60% 18%)"/></linearGradient>
+<linearGradient id="c25" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(25 70% 46%)"/><stop offset="1" stop-color="hsl(75 60% 18%)"/></linearGradient>
+<linearGradient id="c205" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(205 70% 46%)"/><stop offset="1" stop-color="hsl(255 60% 18%)"/></linearGradient>
+<linearGradient id="c150" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(150 70% 46%)"/><stop offset="1" stop-color="hsl(200 60% 18%)"/></linearGradient>
+<style>
+.t{font-family:Manrope,'Segoe UI',Arial,sans-serif;fill:#eaf0ff;font-size:14px}
+.m{fill:#8e9bc4}
+.s{font-size:12px}
+.b{font-weight:700}
+.h{font-family:Unbounded,'Segoe UI',Arial,sans-serif;font-weight:500;fill:#eaf0ff}
+.g{fill:#161c3c;fill-opacity:.62;stroke:#8caaff;stroke-opacity:.18}
+.cv{font-family:Unbounded,'Segoe UI',Arial,sans-serif;font-weight:700;font-size:13px;fill:#fff}
+.ci{font-family:Manrope,'Segoe UI',Arial,sans-serif;font-size:10px;fill:#fff;fill-opacity:.85}
+</style>
+</defs>
+<rect width="1200" height="750" fill="url(#bg1)"/>
+<rect width="1200" height="750" fill="url(#glow1)"/>
+<rect width="1200" height="750" fill="url(#glow2)"/>
+<!-- sidebar -->
+<line x1="216" y1="0" x2="216" y2="750" stroke="#8caaff" stroke-opacity=".18"/>
+<text x="36" y="56" class="h" font-size="17" fill="url(#brand)" style="fill:url(#brand);font-weight:700">LIBRARY TECH</text>
+<rect x="16" y="96" width="184" height="42" rx="12" fill="url(#navon)"/>
+<rect x="16" y="105" width="3" height="24" rx="2" fill="#7df3ff"/>
+<text x="36" y="122" class="t">Dashboard</text>
+<text x="36" y="168" class="t m">Books</text>
+<text x="36" y="214" class="t m">Circulation</text>
+<text x="36" y="260" class="t m">Students</text>
+<text x="36" y="306" class="t m">Database schema</text>
+<text x="32" y="676" class="t m s">Library Admin (admin)</text>
+<rect x="28" y="692" width="84" height="30" rx="9" fill="none" stroke="#8caaff" stroke-opacity=".3"/>
+<text x="70" y="712" class="t s" text-anchor="middle">Log out</text>
+<!-- header -->
+<text x="240" y="72" class="h" font-size="28">Dashboard</text>
+<text x="240" y="96" class="t m">Fri Nov 27 2026</text>
+<!-- kpis -->
+<g>
+<rect x="240" y="116" width="212" height="92" rx="18" class="g"/><text x="260" y="162" class="h" font-size="34">8</text><text x="260" y="190" class="t m s">Book titles</text>
+<rect x="476" y="116" width="212" height="92" rx="18" class="g"/><text x="496" y="162" class="h" font-size="34">6</text><text x="496" y="190" class="t m s">Students</text>
+<rect x="712" y="116" width="212" height="92" rx="18" class="g"/><text x="732" y="162" class="h" font-size="34">3</text><text x="732" y="190" class="t m s">Books on loan</text>
+<rect x="948" y="116" width="212" height="92" rx="18" class="g"/><text x="968" y="162" class="h" font-size="34" style="fill:#ff6b7d">1</text><text x="968" y="190" class="t m s">Overdue</text>
+</g>
+<!-- shelf -->
+<text x="240" y="248" class="h" font-size="16">Latest books</text>
+<g>
+<rect x="240" y="266" width="130" height="170" rx="6" fill="url(#c100)"/><rect x="240" y="266" width="5" height="170" fill="#fff" fill-opacity=".18"/>
+<text x="256" y="286" class="ci">Dystopian</text><text x="256" y="372" class="cv">Animal</text><text x="256" y="390" class="cv">Farm</text><text x="256" y="424" class="ci">George Orwell</text>
+<rect x="394" y="266" width="130" height="170" rx="6" fill="url(#c350)"/><rect x="394" y="266" width="5" height="170" fill="#fff" fill-opacity=".18"/>
+<text x="410" y="286" class="ci">Philippine Lit.</text><text x="410" y="354" class="cv">Noli Me</text><text x="410" y="372" class="cv">Tangere</text><text x="410" y="424" class="ci">Jose Rizal</text>
+<rect x="548" y="266" width="130" height="170" rx="6" fill="url(#c40)"/><rect x="548" y="266" width="5" height="170" fill="#fff" fill-opacity=".18"/>
+<text x="564" y="286" class="ci">Fiction</text><text x="564" y="372" class="cv">The</text><text x="564" y="390" class="cv">Alchemist</text><text x="564" y="424" class="ci">Paulo Coelho</text>
+<rect x="702" y="266" width="130" height="170" rx="6" fill="url(#c25)"/><rect x="702" y="266" width="5" height="170" fill="#fff" fill-opacity=".18"/>
+<text x="718" y="286" class="ci">History</text><text x="718" y="380" class="cv">Sapiens</text><text x="718" y="424" class="ci">Yuval Noah Harari</text>
+<rect x="856" y="266" width="130" height="170" rx="6" fill="url(#c205)"/><rect x="856" y="266" width="5" height="170" fill="#fff" fill-opacity=".18"/>
+<text x="872" y="286" class="ci">Technology</text><text x="872" y="372" class="cv">Clean</text><text x="872" y="390" class="cv">Code</text><text x="872" y="424" class="ci">Robert C. Martin</text>
+<rect x="1010" y="266" width="130" height="170" rx="6" fill="url(#c150)"/><rect x="1010" y="266" width="5" height="170" fill="#fff" fill-opacity=".18"/>
+<text x="1026" y="286" class="ci">Fantasy</text><text x="1026" y="372" class="cv">The</text><text x="1026" y="390" class="cv">Hobbit</text><text x="1026" y="424" class="ci">J.R.R. Tolkien</text>
+</g>
+<!-- recent circulation -->
+<rect x="240" y="472" width="920" height="248" rx="18" class="g"/>
+<text x="262" y="504" class="h" font-size="15">Recent circulation</text>
+<g class="t m s"><text x="262" y="536" class="t m s">Book</text><text x="500" y="536" class="t m s">Student</text><text x="740" y="536" class="t m s">Due</text><text x="920" y="536" class="t m s">Status</text></g>
+<line x1="262" y1="546" x2="1138" y2="546" stroke="#8caaff" stroke-opacity=".18"/>
+<g class="t s">
+<text x="262" y="572" class="t">Sapiens</text><text x="500" y="572" class="t">Carlo Mendoza</text><text x="740" y="572" class="t">2026-11-15</text>
+<rect x="920" y="558" width="72" height="20" rx="10" fill="none" stroke="#5ef2b0" stroke-opacity=".4"/><text x="956" y="572" text-anchor="middle" class="t s b" style="fill:#5ef2b0">returned</text>
+<text x="262" y="604" class="t">Nineteen Eighty-Four</text><text x="500" y="604" class="t">Sofia Garcia</text><text x="740" y="604" class="t">2026-10-18</text>
+<rect x="920" y="590" width="72" height="20" rx="10" fill="none" stroke="#ff6b7d" stroke-opacity=".4"/><text x="956" y="604" text-anchor="middle" class="t s b" style="fill:#ff6b7d">lost</text>
+<text x="262" y="636" class="t">Noli Me Tangere</text><text x="500" y="636" class="t">Mark Villanueva</text><text x="740" y="636" class="t">2026-12-09</text>
+<rect x="920" y="622" width="72" height="20" rx="10" fill="none" stroke="#7df3ff" stroke-opacity=".4"/><text x="956" y="636" text-anchor="middle" class="t s b" style="fill:#7df3ff">issued</text>
+<text x="262" y="668" class="t">Clean Code</text><text x="500" y="668" class="t">Angela Reyes</text><text x="740" y="668" class="t">2026-11-09</text>
+<rect x="920" y="654" width="72" height="20" rx="10" fill="none" stroke="#5ef2b0" stroke-opacity=".4"/><text x="956" y="668" text-anchor="middle" class="t s b" style="fill:#5ef2b0">returned</text>
+<text x="262" y="700" class="t">The Hobbit</text><text x="500" y="700" class="t">Juan Dela Cruz</text><text x="740" y="700" class="t">2026-11-21</text>
+<rect x="920" y="686" width="72" height="20" rx="10" fill="none" stroke="#ffc86b" stroke-opacity=".5"/><text x="956" y="700" text-anchor="middle" class="t s b" style="fill:#ffc86b">overdue</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1N2Y1Y2RlYi00ZGY1LTRmZWEtODcyNi0zMDU0MmMzZjY1MjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCyjYRsQveyw5I9kMF5GrSQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2NGU1NGU4Mi0xYzljLTQyNjEtYmVlOS0wZGRiMDgzMjhkNmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoEoNVt4SVifQzyGDf+1ExrwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg26TrcCs7hW6rinaJoH4Oa1+HorYrTrt+3+w3LLi6nX+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDTU9zQRg6GAaMW9RHQZdW4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID2xgwK2jy2ZKDhvDNGVAxVS5qwPwQzx9sgvcFHOJcq0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSJjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU3ZjVjZGViLTRkZjUtNGZlYS04NzI2LTMwNTQyYzNmNjUyMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk0Y2M0YzQwLTgyMTgtNGFhNy05ODIyLWViMzM0MGUwNWVlZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDbpOtwKzuFbquKdomgfg5rX4eititOu37f7DcsuLqdf6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+4PIUiveF5KqFxWF6jfjMtn3dGaWCkFKOdVy9Zi07aqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggu2geBAikNG3A6r6SHLzbsrxzFk1Uy0nNwPMmeXuc9ep0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIkKG/wDbp+LEjVvMwsr+LetLl7RkRpREUAueVHWtatBcq1jVXcK4m/U66lXjjVwiFK8ker2korbOj5zGZ37YEM=</c2pa:manifest></metadata></svg>
