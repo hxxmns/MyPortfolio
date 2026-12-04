@@ -149,9 +149,17 @@ const RX = 380, RY = 150;
 const stars = (n: number, k: number, rMin: number, rMax: number) =>
   Array.from({ length: n }, (_, i) => {
     const d = Math.pow(rand(i, k) + 0.5, 1.6), a = (rand(i, k + 1) + 0.5) * Math.PI * 2, r = rMin + (rand(i, k + 2) + 0.5) * (rMax - rMin);
-    return { x: Math.cos(a) * d * RX, y: Math.sin(a) * d * RY, r: r * (1 - 0.35 * d), o: Math.pow(1 - d, 0.8), c: i % 4 === 0 ? "#a7f3d0" : "#ffffff" };
+    const q = (v: number) => Math.round(v * 100) / 100;   // rounded so the server and the browser print identical numbers (no hydration mismatch)
+    return { x: q(Math.cos(a) * d * RX), y: q(Math.sin(a) * d * RY), r: q(r * (1 - 0.35 * d)), o: q(Math.pow(1 - d, 0.8)), c: i % 4 === 0 ? "#a7f3d0" : "#ffffff" };
   });
 const FAR = stars(130, 10, 0.7, 1.2), MIDS = stars(34, 20, 1.4, 2.1), MIDS_B = stars(34, 30, 1.4, 2.1), BIG = stars(16, 40, 2.4, 3.4);
+
+/* same value on the server and on the first client render, so a visitor with "reduce motion" on no longer breaks hydration */
+function useReduce() {
+  const r = !!useReducedMotion(), [m, setM] = useState(false);
+  useEffect(() => setM(true), []);
+  return m && r;
+}
 
 function Stars({ list, halo, style }: { list: typeof FAR; halo?: boolean; style?: React.CSSProperties }) {
   return (
@@ -208,7 +216,7 @@ const Stats = memo(function Stats({ n, total }: { n: number; total: number }) {
 });
 
 export default function TechStackSection({ groups }: { groups: TechGroup[] }) {
-  const n = groups.length, mid = (n - 1) / 2, reduce = !!useReducedMotion(), all = useMemo(() => groups.flatMap((g) => g.items), [groups]), logos = useMemo(() => Object.assign({}, ...groups.map((g) => g.logos ?? {})) as Record<string, string>, [groups]),
+  const n = groups.length, mid = (n - 1) / 2, reduce = useReduce(), all = useMemo(() => groups.flatMap((g) => g.items), [groups]), logos = useMemo(() => Object.assign({}, ...groups.map((g) => g.logos ?? {})) as Record<string, string>, [groups]),
     evens = useMemo(() => all.filter((_, i) => i % 2 === 0), [all]), odds = useMemo(() => all.filter((_, i) => i % 2 === 1), [all]);
   const [open, setOpen] = useState(false), [hover, setHover] = useState(false), [press, setPress] = useState(false), [wide, setWide] = useState(true), [burst, setBurst] = useState(0), [hoverIdx, setHoverIdx] = useState<number | null>(null), [calm, setCalm] = useState(false), [closing, setClosing] = useState(false), [winding, setWinding] = useState(false);
   const box = useRef<HTMLDivElement>(null), wasOpen = useRef(false), pressAt = useRef(0), openedAt = useRef(0), closeT = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);

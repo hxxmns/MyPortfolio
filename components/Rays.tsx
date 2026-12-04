@@ -16,7 +16,7 @@ export default function Rays() {
             style={{ left: b.l, top: b.t, width: b.w, height: b.h, background: `radial-gradient(closest-side, rgba(52,211,153,${b.a}), transparent)`, animationDuration: `${b.d}s`, animationDelay: `-${i * 5}s`, ["--r" as string]: `${b.r}deg` }} />
         ))}
       </div>
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,transparent_20%,rgba(0,0,0,.92)_100%)]" />
+      <div className="rays-vignette absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,transparent_20%,rgba(0,0,0,.92)_100%)]" />
     </div>
   );
 }

@@ -9,7 +9,7 @@ import type { Project } from "@/lib/content";
 type Tab = "demo" | "shots" | "about";
 const accentOf = (p: Project) => p.accent || "#34d399";
 const mix = (c: string, pct: number, w = "transparent") => `color-mix(in srgb, ${c} ${pct}%, ${w})`;
-const Chip = ({ t }: { t: string }) => <li className="rounded-full border px-3 py-1 font-mono text-[11px]" style={{ borderColor: mix("var(--acc,#34d399)", 45), background: mix("var(--acc,#34d399)", 12), color: mix("var(--acc,#34d399)", 60, "white") }}>{t}</li>;
+const Chip = ({ t }: { t: string }) => <li className="acc-text rounded-full border px-3 py-1 font-mono text-[11px]" style={{ borderColor: mix("var(--acc,#34d399)", 45), background: mix("var(--acc,#34d399)", 12), color: mix("var(--acc,#34d399)", 60, "white") }}>{t}</li>;
 const ytEmbed = (u: string) => { const m = u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/); return m ? `https://www.youtube.com/embed/${m[1]}` : null; };
 const Arrow = ({ dir }: { dir: "l" | "r" }) => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="h-4 w-4"><path d={dir === "l" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} /></svg>;
 const toolBtn = "grid h-7 min-w-7 place-items-center rounded-md border border-white/10 px-2 font-mono text-[11px] text-stone-300 transition hover:border-ember hover:text-white";
@@ -187,7 +187,7 @@ function ProjectCard({ p, focus }: { p: Project; focus: boolean }) {
   const sub = [p.role, p.year].filter(Boolean).join("  ·  ");
   return (
     <div style={{ "--acc": acc, borderColor: mix(acc, focus ? 45 : 22), background: `linear-gradient(180deg, ${mix(acc, 18)}, ${mix(acc, 4)})`, boxShadow: "0 20px 40px -24px rgba(0,0,0,.85)" } as React.CSSProperties}
-      className="glass group h-full overflow-hidden rounded-2xl border transition-shadow duration-300">
+      className="glass proj-card group h-full overflow-hidden rounded-2xl border transition-shadow duration-300">
       <div className="flex h-full flex-col text-left">
         <div className="relative aspect-[4/3] overflow-hidden" style={{ background: `linear-gradient(135deg, ${mix(acc, 55)}, ${mix(acc, 8)})` }}>
           {p.cover
@@ -201,7 +201,7 @@ function ProjectCard({ p, focus }: { p: Project; focus: boolean }) {
           {sub && <p className="mt-0.5 font-mono text-[11px] text-stone-500">{sub}</p>}
           <p className="mt-2 line-clamp-2 min-h-[2.9rem] flex-1 text-sm leading-relaxed text-stone-400">{p.description}</p>
           {p.tags.length > 0 && <ul className="mt-3 flex max-h-[1.75rem] flex-wrap gap-1.5 overflow-hidden">{p.tags.slice(0, 3).map((t) => <Chip key={t} t={t} />)}</ul>}
-          <span className="mt-4 font-mono text-xs" style={{ color: focus ? lite : undefined }}>{focus ? "Open project ↗" : <span className="text-stone-500">Bring to center</span>}</span>
+          <span className="acc-text mt-4 font-mono text-xs" style={{ color: focus ? lite : undefined }}>{focus ? "Open project ↗" : <span className="text-stone-500">Bring to center</span>}</span>
         </div>
       </div>
     </div>
@@ -233,7 +233,7 @@ function Slot({ p, off, n, cw, ch, step, onClick }: { p: Project; off: number; n
       {/* the lift is on this inner layer so the hover area stays put and never flickers */}
       <motion.div animate={{ y: side && lit ? -16 : 0 }} transition={{ type: "spring", stiffness: 420, damping: 30 }} className="relative h-full">
         <ProjectCard p={p} focus={off === 0} />
-        <span aria-hidden className="pointer-events-none absolute inset-0 rounded-2xl bg-black transition-opacity duration-300" style={{ opacity: side && !lit ? DIM[d] ?? 0 : 0 }} />
+        <span aria-hidden className="proj-dim pointer-events-none absolute inset-0 rounded-2xl bg-black transition-opacity duration-300" style={{ opacity: side && !lit ? DIM[d] ?? 0 : 0 }} />
       </motion.div>
     </motion.div>
   );
@@ -243,7 +243,7 @@ function Carousel({ projects, onOpen }: { projects: Project[]; onOpen: (k: numbe
   const box = useRef<HTMLDivElement>(null), moved = useRef(false);
   const n = projects.length, half = Math.floor(n / 2);
   const [w, setW] = useState(0), [a, setA] = useState(half);       // start on the middle project
-  const wide = w >= 768, cw = w ? (wide ? w * 0.2 : w * 0.42) : 0, step = cw * (wide ? 0.56 : 0.4), cardH = cw * 0.75 + 210, ch = cardH + 24;   // smaller step = more overlap
+  const wide = w >= 768, small = w > 0 && w < 520, cw = w ? (wide ? w * 0.2 : small ? w * 0.62 : w * 0.42) : 0, step = cw * (wide ? 0.56 : small ? 0.64 : 0.4), cardH = cw * 0.75 + 210, ch = cardH + 24;   // smaller step = more overlap
   useEffect(() => {
     const el = box.current; if (!el) return;
     const ro = new ResizeObserver(() => setW(el.clientWidth)); ro.observe(el); setW(el.clientWidth);

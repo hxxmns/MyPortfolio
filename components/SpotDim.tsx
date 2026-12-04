@@ -25,7 +25,7 @@ export default function SpotDim({ active, target, rx = 280, ry = 240, yRatio = 0
   }, [active, target, yRatio]);
   if (!ready) return null;
   return createPortal(
-    <div ref={el} aria-hidden style={{
+    <div ref={el} aria-hidden className="spot-dim" style={{
       position: "fixed", inset: 0, zIndex: 60, pointerEvents: "none", willChange: "opacity", opacity: active ? 1 : 0, transition: active ? "opacity .35s ease" : "opacity .2s ease",
       background: `radial-gradient(ellipse ${rx}px ${ry}px at var(--x, 50%) var(--y, 50%), rgba(110,231,183,.10) 0%, rgba(110,231,183,0) 52%, rgba(2,4,3,.8) 100%)`,
     }} />,
